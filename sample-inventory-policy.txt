@@ -1,0 +1,30 @@
+
+DELIMOMO - INVENTORY MANAGEMENT POLICY
+
+1. Product Information
+
+Chicken Momo - Frozen
+Veg Momo - Frozen
+Paneer Momo - Frozen
+
+2. Inventory Management
+
+All products must follow the FIFO method.
+FIFO means First In, First Out.
+Products received earlier must be dispatched first.
+
+3. Storage Policy
+
+All frozen momo products must be stored in freezers.
+Products must remain frozen until dispatch.
+
+4. Expiry Management
+
+Every product batch must have a manufacturing date and expiry date.
+Employees must check expiry dates before dispatch.
+Expired products must never be dispatched.
+
+5. Stock Management
+
+Employees must update inventory records after every purchase and dispatch.
+Physical stock must be reconciled with recorded stock regularly.

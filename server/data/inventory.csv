@@ -1,0 +1,7 @@
+
+sku,product,category,quantity,unit,expiryDate,batch
+DM001,Chicken Momo,Non-Veg,500,pieces,2026-12-15,BCH101
+DM002,Vegetable Momo,Veg,300,pieces,2026-12-20,BCH102
+DM003,Paneer Momo,Veg,150,pieces,2026-12-10,BCH103
+DM004,Corn Cheese Momo,Veg,250,pieces,2026-12-18,BCH104
+DM005,Chicken Momo,Non-Veg,200,pieces,2026-12-25,BCH105
